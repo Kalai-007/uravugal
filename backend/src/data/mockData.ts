@@ -1,0 +1,162 @@
+/**
+ * Mock Database
+ * Contains all mock data for products and categories
+ * In production, this would be replaced with a real database
+ */
+
+import { Product, Category } from '../types/index.js';
+
+export const CATEGORIES: Category[] = [
+  {
+    id: 'vegetables',
+    name: 'Vegetables',
+    image: 'https://images.unsplash.com/photo-1566385101042-1a0aa0c1268c?q=80&w=600&auto=format&fit=crop',
+    description: 'Fresh seasonal vegetables',
+  },
+  {
+    id: 'fruits',
+    name: 'Fruits',
+    image: 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?q=80&w=600&auto=format&fit=crop',
+    description: 'Organic and fresh fruits',
+  },
+  {
+    id: 'dairy',
+    name: 'Dairy & Eggs',
+    image: 'https://images.unsplash.com/photo-1628088062854-d1870b4553da?q=80&w=600&auto=format&fit=crop',
+    description: 'Milk, yogurt, cheese, and eggs',
+  },
+  {
+    id: 'bakery',
+    name: 'Bakery',
+    image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=600&auto=format&fit=crop',
+    description: 'Fresh baked goods daily',
+  },
+  {
+    id: 'snacks',
+    name: 'Snacks & Pantry',
+    image: 'https://images.unsplash.com/photo-1621939514649-280e2ee25f60?q=80&w=600&auto=format&fit=crop',
+    description: 'Ready-to-eat snacks and pantry items',
+  },
+  {
+    id: 'beverages',
+    name: 'Beverages',
+    image: 'https://images.unsplash.com/photo-1527661591475-527312dd65f5?q=80&w=600&auto=format&fit=crop',
+    description: 'Drinks and beverages',
+  },
+];
+
+export const PRODUCTS: Product[] = [
+  // Vegetables
+  {
+    id: 'prod_001',
+    name: 'Fresh Tomatoes',
+    description: 'Juicy red tomatoes, perfect for salads and cooking',
+    price: 40,
+    originalPrice: 50,
+    image: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=600&auto=format&fit=crop',
+    category: 'vegetables',
+    rating: 4.5,
+    reviews: 234,
+    inStock: true,
+    unit: 'per kg',
+    discount: 10,
+  },
+  {
+    id: 'prod_002',
+    name: 'Organic Spinach',
+    description: 'Fresh green spinach, nutrient-rich and tender',
+    price: 30,
+    originalPrice: 40,
+    image: 'https://images.unsplash.com/photo-1576045057995-568f588f82fb?q=80&w=600&auto=format&fit=crop',
+    category: 'vegetables',
+    rating: 4.8,
+    reviews: 156,
+    inStock: true,
+    unit: 'per bunch',
+    discount: 10,
+  },
+  {
+    id: 'prod_003',
+    name: 'Carrots',
+    description: 'Crunchy orange carrots, great for salads and cooking',
+    price: 35,
+    originalPrice: 45,
+    image: 'https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?q=80&w=600&auto=format&fit=crop',
+    category: 'vegetables',
+    rating: 4.6,
+    reviews: 189,
+    inStock: true,
+    unit: 'per kg',
+    discount: 10,
+  },
+  {
+    id: 'prod_004',
+    name: 'Broccoli',
+    description: 'Fresh green broccoli, packed with nutrients',
+    price: 60,
+    originalPrice: 75,
+    image: 'https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?q=80&w=600&auto=format&fit=crop',
+    category: 'vegetables',
+    rating: 4.7,
+    reviews: 145,
+    inStock: true,
+    unit: 'per kg',
+    discount: 15,
+  },
+  // Fruits
+  {
+    id: 'prod_005',
+    name: 'Bananas',
+    description: 'Sweet yellow bananas, rich in potassium',
+    price: 50,
+    originalPrice: 60,
+    image: 'https://images.unsplash.com/photo-1603833665858-e61d17a86224?q=80&w=600&auto=format&fit=crop',
+    category: 'fruits',
+    rating: 4.9,
+    reviews: 342,
+    inStock: true,
+    unit: 'per dozen',
+    discount: 10,
+  },
+  {
+    id: 'prod_006',
+    name: 'Apples',
+    description: 'Crisp red apples, ideal for snacking',
+    price: 120,
+    originalPrice: 150,
+    image: 'https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?q=80&w=600&auto=format&fit=crop',
+    category: 'fruits',
+    rating: 4.7,
+    reviews: 278,
+    inStock: true,
+    unit: 'per kg',
+    discount: 30,
+  },
+  // Dairy
+  {
+    id: 'prod_009',
+    name: 'Full Cream Milk',
+    description: '1L fresh full cream milk',
+    price: 65,
+    image: 'https://images.unsplash.com/photo-1550583724-125581fe2f8a?q=80&w=600&auto=format&fit=crop',
+    category: 'dairy',
+    rating: 4.5,
+    reviews: 412,
+    inStock: true,
+    unit: '1L',
+  },
+  {
+    id: 'prod_011',
+    name: 'Paneer',
+    description: 'Soft homemade paneer, 400g',
+    price: 180,
+    originalPrice: 220,
+    image: 'https://images.unsplash.com/photo-1567184109191-c291be599218?q=80&w=600&auto=format&fit=crop',
+    category: 'dairy',
+    rating: 4.8,
+    reviews: 345,
+    inStock: true,
+    unit: '400g',
+    discount: 40,
+  }
+];
