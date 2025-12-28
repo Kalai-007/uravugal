@@ -40,15 +40,42 @@ echo ""
 
 echo -e "${GREEN}Setup Complete!${NC}"
 echo ""
-echo "To start the application:"
+echo -e "${YELLOW}[*] Starting Backend and Frontend servers...${NC}"
 echo ""
-echo -e "${YELLOW}Terminal 1 - Backend:${NC}"
-echo "  cd backend"
-echo "  npm run dev"
+
+# Go back to root directory
+cd ..
+
+# Start Backend server in background
+echo -e "${YELLOW}Starting Backend...${NC}"
+cd backend
+npm run dev &
+BACKEND_PID=$!
+echo -e "${GREEN}✓ Backend started (PID: $BACKEND_PID)${NC}"
 echo ""
-echo -e "${YELLOW}Terminal 2 - Frontend:${NC}"
-echo "  cd frontend"
-echo "  npm run dev"
+
+# Start Frontend server in background
+echo -e "${YELLOW}Starting Frontend...${NC}"
+cd ../frontend
+npm run dev &
+FRONTEND_PID=$!
+echo -e "${GREEN}✓ Frontend started (PID: $FRONTEND_PID)${NC}"
 echo ""
+
+echo -e "${GREEN}✓ All servers are running!${NC}"
+echo ""
+echo "Backend:  http://localhost:5000"
+echo "Frontend: http://localhost:5173"
+echo ""
+echo -e "${YELLOW}To stop the servers, run:${NC}"
+echo "  kill $BACKEND_PID $FRONTEND_PID"
+echo ""
+echo -e "${YELLOW}Opening Frontend in browser...${NC}"
+sleep 2
+open http://localhost:5173 2>/dev/null || xdg-open http://localhost:5173 2>/dev/null || echo "Please open http://localhost:5173 in your browser"
+echo ""
+
+# Wait for both processes
+wait
 echo "Then open: http://localhost:5173"
 echo ""

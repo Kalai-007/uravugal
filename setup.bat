@@ -36,16 +36,25 @@ echo.
 
 echo Setup Complete!
 echo.
-echo To start the application:
+echo [*] Starting Backend and Frontend servers...
 echo.
-echo Terminal 1 - Backend:
-echo   cd backend
-echo   npm run dev
+
+REM Start Backend server in a new window
+cd ..\backend
+start "Uravugal Backend" cmd /k "npm run dev"
+
+REM Start Frontend server in a new window
+cd ..\frontend
+start "Uravugal Frontend" cmd /k "npm run dev"
+
 echo.
-echo Terminal 2 - Frontend:
-echo   cd frontend
-echo   npm run dev
+echo ✓ Servers are starting...
 echo.
-echo Then open: http://localhost:5173
+echo Backend:  http://localhost:5000
+echo Frontend: http://localhost:5173
+echo.
+echo Opening Frontend in browser...
+timeout /t 3 /nobreak
+start http://localhost:5173
 echo.
 pause
